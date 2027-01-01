@@ -7,7 +7,9 @@
 <style>
   html, body { height: 100%; margin: 0; }
   body { background: #fff; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         display: flex; align-items: center; justify-content: center; text-align: center; }
+         display: flex; flex-direction: column; text-align: center; }
+  .header { width: 100%; height: 34vh; min-height: 180px; max-height: 360px; background: #7fb2e5 url("header.jpg") 45% 45% / cover no-repeat; }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem 1rem; }
   h1 { font-size: 3rem; font-weight: 600; margin: 0 0 1rem; }
   .accent { width: 64px; height: 3px; background: #c8102e; margin: 0 auto 1.25rem; border: 0; }
   a { font-size: 1.25rem; color: #1a1a1a; text-decoration: none; }
@@ -15,6 +17,7 @@
 </style>
 </head>
 <body>
+  <div class="header" role="img" aria-label="Bighorn sheep on desert rocks under a blue sky"></div>
   <main>
     <h1>Tom Gartner</h1>
     <hr class="accent">
